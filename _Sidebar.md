@@ -1,4 +1,4 @@
-#problem defination
+#[problem defination]
 
 |1|should the machine be automatic or semi-automatic?|yes
 |2|should the machine store arrows
