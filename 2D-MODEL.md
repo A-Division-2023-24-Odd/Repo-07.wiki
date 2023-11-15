@@ -6,3 +6,7 @@
 ![image](https://github.com/A-Division-2023-24-Odd/Repo-07/assets/148031842/76e0c41d-2efc-4796-81de-c03c1ab08e8b)
 ## 4 crank slider
 ![image](https://github.com/A-Division-2023-24-Odd/Repo-07/assets/148031842/ad0c4af9-dede-4486-aabb-74a607623fd0)
+## 5 rotator
+![image](https://github.com/A-Division-2023-24-Odd/Repo-07/assets/148031842/7551c8a0-5061-4232-8287-de3e0a075660)
+## 6 arrow supporter
+![image](https://github.com/A-Division-2023-24-Odd/Repo-07/assets/148031842/b741d651-1781-4c95-8c9d-165beea6afc2)
